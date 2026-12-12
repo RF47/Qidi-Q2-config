@@ -1,0 +1,2 @@
+python tools/deploy.py --host 192.168.X.X --dry-run   # la primera vez: muestra qué subiría, sin tocar nada
+python tools/deploy.py                                 # después: sube, hace backup y ofrece reiniciar

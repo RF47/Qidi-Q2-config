@@ -1,0 +1,3 @@
+# Copias de lo que habia en la impresora antes de cada tools/deploy.py
+deploy-backups/
+__pycache__/
